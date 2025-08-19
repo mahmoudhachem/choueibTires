@@ -7,13 +7,13 @@ import "swiper/css/pagination";
 import "./App.css";
 
 const images = [
-  process.env.PUBLIC_URL + "/images/photo1.jpg",
-  process.env.PUBLIC_URL + "/images/photo.JPG",
-  process.env.PUBLIC_URL + "/images/phot.JPG",
-  process.env.PUBLIC_URL + "/images/pho.JPG",
-  process.env.PUBLIC_URL + "/images/ph.JPG",
-  process.env.PUBLIC_URL + "/images/photo6.jpg",
-  process.env.PUBLIC_URL + "/images/p.JPG",
+  process.env.PUBLIC_URL + "/images/6.JPG",
+  process.env.PUBLIC_URL + "/images/5.JPG",
+  process.env.PUBLIC_URL + "/images/1.JPG",
+  process.env.PUBLIC_URL + "/images/2.JPG",
+  process.env.PUBLIC_URL + "/images/3.JPG",
+  process.env.PUBLIC_URL + "/images/4.JPG",
+  process.env.PUBLIC_URL + "/images/7.JPG",
 ];
 
 const buttons = [
@@ -69,7 +69,7 @@ const buttons = [
   },
   {
     label: "TikTok",
-    href: "https://tiktok.com",
+    href: "https://www.tiktok.com/@mostafachaib875?_t=ZS-8z0PWjuzmSI&_r=1",
     color: "bg-black",
     icon: (
       <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
